@@ -1,0 +1,19 @@
+{
+    "planting_schedule": [],
+    "seasonal_recommendations": {
+        "Spring": [
+            "Oak",
+            "Maple",
+            "Birch"
+        ],
+        "Summer": [
+            "Pine",
+            "Cedar"
+        ],
+        "Fall": [
+            "Willow",
+            "Redwood"
+        ],
+        "Winter": []
+    }
+}

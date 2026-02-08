@@ -1,0 +1,35 @@
+{
+    "nodes": {
+        "MUL": {
+            "group": null,
+            "soil_type": "Clay",
+            "sunlight": "Unknown",
+            "planted_trees": []
+        },
+        "": {
+            "group": null,
+            "soil_type": "Unknown",
+            "sunlight": "Unknown",
+            "planted_trees": []
+        },
+        "hh": {
+            "group": null,
+            "soil_type": "Clay",
+            "sunlight": "Unknown",
+            "planted_trees": []
+        },
+        "Green town": {
+            "group": null,
+            "soil_type": "Unknown",
+            "sunlight": "Unknown",
+            "planted_trees": []
+        }
+    },
+    "edges": {
+        "MUL": [],
+        "": [],
+        "hh": [],
+        "Green town": []
+    },
+    "location_groups": {}
+}

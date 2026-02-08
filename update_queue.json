@@ -1,0 +1,877 @@
+[
+    {
+        "timestamp": "2025-12-08 09:38:53",
+        "action": "Addition",
+        "tree_id": "TR0001",
+        "details": "Added Pine at ",
+        "id": 1
+    },
+    {
+        "timestamp": "2025-12-08 09:39:58",
+        "action": "Backup",
+        "tree_id": "System",
+        "details": "Created backup folder at C:\\Users\\sajjal dildar\\Desktop\\EcoRoot_Backup_20251208_093945",
+        "id": 2
+    },
+    {
+        "timestamp": "2025-12-08 09:40:53",
+        "action": "Backup",
+        "tree_id": "System",
+        "details": "Created backup folder at C:\\Users\\sajjal dildar\\Desktop\\EcoRoot_Backup_20251208_094045",
+        "id": 3
+    },
+    {
+        "timestamp": "2025-12-09 13:50:17",
+        "action": "Addition",
+        "tree_id": "TR0002",
+        "details": "Added Birch at MUL",
+        "id": 4
+    },
+    {
+        "timestamp": "2025-12-09 13:51:18",
+        "action": "Backup",
+        "tree_id": "System",
+        "details": "Created backup folder at C:\\Users\\sajjal dildar\\Desktop\\EcoRoot_Backup_20251209_135050",
+        "id": 5
+    },
+    {
+        "timestamp": "2025-12-09 14:03:50",
+        "action": "Addition",
+        "tree_id": "TR0003",
+        "details": "Added Pine at ",
+        "id": 6
+    },
+    {
+        "timestamp": "2025-12-09 15:54:00",
+        "action": "Backup",
+        "tree_id": "System",
+        "details": "Created backup folder at C:\\Users\\sajjal dildar\\Desktop\\EcoRoot_Backup_20251209_155309",
+        "id": 7
+    },
+    {
+        "timestamp": "2025-12-09 15:58:06",
+        "action": "Addition",
+        "tree_id": "TR0004",
+        "details": "Added Oak at MUL",
+        "id": 8
+    },
+    {
+        "timestamp": "2025-12-11 12:23:26",
+        "action": "Addition",
+        "tree_id": "TR0005",
+        "details": "Added Pine at ",
+        "id": 9
+    },
+    {
+        "timestamp": "2025-12-11 13:54:28",
+        "action": "Backup",
+        "tree_id": "System",
+        "details": "Created backup folder at C:\\Users\\sajjal dildar\\Desktop\\EcoRoot_Backup_20251211_135421",
+        "id": 10
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:19:00",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:19:00.204189",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 11
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:19:00",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:19:00.204986",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 12
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:19:00",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:19:00.205656",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 13
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:19:00",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:19:00.271125",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 14
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:19:00",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:19:00.271430",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 15
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:24:17",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:24:17.000503",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 16
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:24:17",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:24:17.000945",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 17
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:24:17",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:24:17.001313",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 18
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:24:17",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:24:17.001678",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 19
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:24:17",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:24:17.002087",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 20
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:01",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:30:01.862369",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 21
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:01",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:30:01.862656",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 22
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:01",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:30:01.862824",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 23
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:01",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:30:01.917641",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 24
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:01",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:30:01.918308",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 25
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:07",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:30:07.612957",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 26
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:07",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:30:07.613169",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 27
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:07",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:30:07.613288",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 28
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:07",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:30:07.613442",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 29
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:07",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:30:07.613645",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 30
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:10",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:30:10.481108",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 31
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:10",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:30:10.481355",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 32
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:10",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:30:10.481546",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 33
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:10",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:30:10.481609",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 34
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:10",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:30:10.481830",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 35
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:12",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:30:12.638645",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 36
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:12",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:30:12.638881",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 37
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:12",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:30:12.639068",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 38
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:12",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:30:12.639131",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 39
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:12",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:30:12.639341",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 40
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:14",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:30:14.623304",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 41
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:14",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:30:14.623507",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 42
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:14",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:30:14.623659",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 43
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:14",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:30:14.623727",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 44
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:14",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:30:14.623933",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 45
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:18",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:30:18.901775",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 46
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:18",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:30:18.901964",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 47
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:18",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:30:18.902126",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 48
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:18",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:30:18.902259",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 49
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:18",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:30:18.902465",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 50
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:21",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:30:21.779260",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 51
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:21",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:30:21.779428",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 52
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:21",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:30:21.779587",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 53
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:21",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:30:21.779752",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 54
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:21",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:30:21.779897",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 55
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:25",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:30:25.690535",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 56
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:25",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:30:25.690765",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 57
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:25",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:30:25.690901",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 58
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:25",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:30:25.691043",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 59
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:30:25",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:30:25.691103",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 60
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:35:30",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:35:30.296729",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 61
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:35:30",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:35:30.297015",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 62
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:35:30",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:35:30.351523",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 63
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:35:30",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:35:30.352243",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 64
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:35:30",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:35:30.352407",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 65
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:40:14",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:40:14.830155",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 66
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:40:14",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:40:14.830313",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 67
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:40:14",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:40:14.830397",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 68
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:40:14",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:40:14.830473",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 69
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:40:14",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:40:14.830647",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 70
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:40:18",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:40:18.963199",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 71
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:40:18",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:40:18.963321",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 72
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:40:18",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:40:18.963415",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 73
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:40:18",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:40:18.963493",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 74
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:40:18",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:40:18.963651",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 75
+    },
+    {
+        "action": "species_recommendation",
+        "timestamp": "2025-12-12 02:40:42",
+        "location_id": "Green town",
+        "tree_type": "Fruit",
+        "recommended_tree": "Mango",
+        "suitability_score": 60,
+        "advice": "Mango suits unknown soil and unknown light. Plant in Winter.",
+        "id": 76
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:49:03",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T02:49:03.811269",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 77
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:49:03",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T02:49:03.811537",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 78
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:49:03",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T02:49:03.811596",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 79
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:49:03",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T02:49:03.811718",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 80
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 02:49:03",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T02:49:03.811905",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 81
+    },
+    {
+        "action": "growth_simulation",
+        "timestamp": "2025-12-12 02:49:11",
+        "tree_id": "TR0003",
+        "predicted_height": 0.0,
+        "predicted_canopy_size": 0.0,
+        "estimated_CO2_absorption": 0.0,
+        "future_health_risk": "High",
+        "id": 82
+    },
+    {
+        "action": "species_plan",
+        "timestamp": "2025-12-12 02:49:29",
+        "location_id": "Green town",
+        "preferences": [
+            "Mango"
+        ],
+        "recommended_species_list": [
+            "Mango",
+            "Willow",
+            "Jamun",
+            "Neem",
+            "Guava"
+        ],
+        "suitability_scores": [
+            64,
+            58,
+            56,
+            54,
+            52
+        ],
+        "ecological_impact_score": 69,
+        "id": 83
+    },
+    {
+        "action": "species_plan",
+        "timestamp": "2025-12-12 02:51:06",
+        "location_id": "Green town",
+        "preferences": [
+            "Mango",
+            "Willow"
+        ],
+        "recommended_species_list": [
+            "Willow",
+            "Mango",
+            "Jamun",
+            "Neem",
+            "Guava"
+        ],
+        "suitability_scores": [
+            65,
+            64,
+            56,
+            54,
+            52
+        ],
+        "ecological_impact_score": 69,
+        "id": 84
+    },
+    {
+        "action": "growth_simulation",
+        "timestamp": "2025-12-12 02:51:17",
+        "tree_id": "TR0003",
+        "predicted_height": 0.0,
+        "predicted_canopy_size": 0.0,
+        "estimated_CO2_absorption": 0.0,
+        "future_health_risk": "High",
+        "id": 85
+    },
+    {
+        "action": "growth_simulation",
+        "timestamp": "2025-12-12 02:51:24",
+        "tree_id": "TR0001",
+        "predicted_height": 0.0,
+        "predicted_canopy_size": 0.0,
+        "estimated_CO2_absorption": 0.0,
+        "future_health_risk": "High",
+        "id": 86
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 03:04:57",
+        "tree_id": "TR0001",
+        "next_watering": "2025-12-17T03:04:57.865398",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 87
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 03:04:57",
+        "tree_id": "TR0002",
+        "next_watering": "2025-12-17T03:04:57.865556",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 88
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 03:04:57",
+        "tree_id": "TR0003",
+        "next_watering": "2025-12-17T03:04:57.865695",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 89
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 03:04:57",
+        "tree_id": "TR0004",
+        "next_watering": "2025-12-17T03:04:57.865766",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 90
+    },
+    {
+        "action": "care_schedule",
+        "timestamp": "2025-12-12 03:04:57",
+        "tree_id": "TR0005",
+        "next_watering": "2025-12-17T03:04:57.865875",
+        "next_pruning": "2026-01-15T00:00:00",
+        "next_fertilizing": "2026-03-10T00:00:00",
+        "id": 91
+    },
+    {
+        "action": "species_plan",
+        "timestamp": "2025-12-12 03:05:09",
+        "location_id": "MUL",
+        "preferences": [
+            "Mango"
+        ],
+        "recommended_species_list": [
+            "Willow",
+            "Guava",
+            "Mango",
+            "Jamun",
+            "Neem"
+        ],
+        "suitability_scores": [
+            72,
+            66,
+            64,
+            56,
+            54
+        ],
+        "ecological_impact_score": 69,
+        "id": 92
+    },
+    {
+        "action": "growth_simulation",
+        "timestamp": "2025-12-12 03:05:17",
+        "tree_id": "TR0003",
+        "predicted_height": 0.0,
+        "predicted_canopy_size": 0.0,
+        "estimated_CO2_absorption": 0.0,
+        "future_health_risk": "High",
+        "id": 93
+    },
+    {
+        "timestamp": "2025-12-13 13:21:48",
+        "action": "Backup",
+        "tree_id": "System",
+        "details": "Created backup folder at C:\\Users\\sajjal dildar\\Desktop\\EcoRoot_Backup_20251213_132139",
+        "id": 94
+    }
+]

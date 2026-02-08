@@ -1,0 +1,8 @@
+pillow>=10.4,<11.0
+cryptography>=43.0,<44.0
+matplotlib>=3.9,<4.0
+torch>=2.4,<3.0
+torchvision>=0.19,<1.0
+numpy>=1.26,<3.0
+pandas>=2.2,<3.0
+scikit-learn>=1.5,<2.0

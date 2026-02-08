@@ -1,0 +1,201 @@
+{
+    "TR0001": {
+        "id": "TR0001",
+        "location": "",
+        "species": "Pine",
+        "stage": "Mature",
+        "date": "2025-12-08",
+        "height": 1.1,
+        "growth_tree": {
+            "stage": "Root",
+            "timestamp": "2025-12-08 09:38:53",
+            "children": [
+                {
+                    "stage": "Seedling",
+                    "timestamp": "2025-12-08 09:38:53",
+                    "children": []
+                },
+                {
+                    "stage": "Sapling",
+                    "timestamp": "2025-12-08 09:38:53",
+                    "children": []
+                },
+                {
+                    "stage": "Young",
+                    "timestamp": "2025-12-08 09:38:53",
+                    "children": []
+                },
+                {
+                    "stage": "Mature",
+                    "timestamp": "2025-12-08 09:38:53",
+                    "children": [
+                        {
+                            "stage": "Old Growth",
+                            "timestamp": "2025-12-08 09:38:53",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "TR0002": {
+        "id": "TR0002",
+        "location": "MUL",
+        "species": "Birch",
+        "stage": "Mature",
+        "date": "2025-12-09",
+        "height": 0.0,
+        "growth_tree": {
+            "stage": "Root",
+            "timestamp": "2025-12-09 13:50:17",
+            "children": [
+                {
+                    "stage": "Seedling",
+                    "timestamp": "2025-12-09 13:50:17",
+                    "children": []
+                },
+                {
+                    "stage": "Sapling",
+                    "timestamp": "2025-12-09 13:50:17",
+                    "children": []
+                },
+                {
+                    "stage": "Young",
+                    "timestamp": "2025-12-09 13:50:17",
+                    "children": []
+                },
+                {
+                    "stage": "Mature",
+                    "timestamp": "2025-12-09 13:50:17",
+                    "children": [
+                        {
+                            "stage": "Old Growth",
+                            "timestamp": "2025-12-09 13:50:17",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "TR0003": {
+        "id": "TR0003",
+        "location": "",
+        "species": "Pine",
+        "stage": "Young",
+        "date": "2025-12-09",
+        "height": 12.0,
+        "growth_tree": {
+            "stage": "Root",
+            "timestamp": "2025-12-09 14:03:50",
+            "children": [
+                {
+                    "stage": "Seedling",
+                    "timestamp": "2025-12-09 14:03:50",
+                    "children": []
+                },
+                {
+                    "stage": "Sapling",
+                    "timestamp": "2025-12-09 14:03:50",
+                    "children": []
+                },
+                {
+                    "stage": "Young",
+                    "timestamp": "2025-12-09 14:03:50",
+                    "children": [
+                        {
+                            "stage": "Mature",
+                            "timestamp": "2025-12-09 14:03:50",
+                            "children": []
+                        },
+                        {
+                            "stage": "Old Growth",
+                            "timestamp": "2025-12-09 14:03:50",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "TR0004": {
+        "id": "TR0004",
+        "location": "MUL",
+        "species": "Oak",
+        "stage": "Young",
+        "date": "2025-12-09",
+        "height": 0.0,
+        "growth_tree": {
+            "stage": "Root",
+            "timestamp": "2025-12-09 15:58:06",
+            "children": [
+                {
+                    "stage": "Seedling",
+                    "timestamp": "2025-12-09 15:58:06",
+                    "children": []
+                },
+                {
+                    "stage": "Sapling",
+                    "timestamp": "2025-12-09 15:58:06",
+                    "children": []
+                },
+                {
+                    "stage": "Young",
+                    "timestamp": "2025-12-09 15:58:06",
+                    "children": [
+                        {
+                            "stage": "Mature",
+                            "timestamp": "2025-12-09 15:58:06",
+                            "children": []
+                        },
+                        {
+                            "stage": "Old Growth",
+                            "timestamp": "2025-12-09 15:58:06",
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "TR0005": {
+        "id": "TR0005",
+        "location": "",
+        "species": "Pine",
+        "stage": "Old Growth",
+        "date": "2025-12-13",
+        "height": 0.0,
+        "growth_tree": {
+            "stage": "Root",
+            "timestamp": "2025-12-11 12:23:26",
+            "children": [
+                {
+                    "stage": "Seedling",
+                    "timestamp": "2025-12-11 12:23:26",
+                    "children": []
+                },
+                {
+                    "stage": "Sapling",
+                    "timestamp": "2025-12-11 12:23:26",
+                    "children": []
+                },
+                {
+                    "stage": "Young",
+                    "timestamp": "2025-12-11 12:23:26",
+                    "children": []
+                },
+                {
+                    "stage": "Mature",
+                    "timestamp": "2025-12-11 12:23:26",
+                    "children": []
+                },
+                {
+                    "stage": "Old Growth",
+                    "timestamp": "2025-12-11 12:23:26",
+                    "children": []
+                }
+            ]
+        }
+    }
+}
